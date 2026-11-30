@@ -1,0 +1,2 @@
+# Normalize text files across Windows and Linux; leave binary files unchanged.
+* text=auto eol=lf
